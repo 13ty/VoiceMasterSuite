@@ -1,0 +1,7 @@
+openai-whisper
+transformers
+sentencepiece
+TTS
+torch
+pydub
+simpleaudio

@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.pkl
+
+# Virtual environments
+venv/
+venv-tts/
+.venv/
+
+# OS and tools
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.code-workspace
+
+# Build/packaging
+build/
+dist/
+*.egg-info/
+
+# Logs and caches
+*.log
+.pytest_cache/
+
+# Project data
+models/
+output/
+*.wav
+temp_audio.wav
+
+# Hugging Face / Transformers caches
+cache/
+hf_home/
+.cache/
+
+# Tkinter-related temp files
+*.tmp
+
+
